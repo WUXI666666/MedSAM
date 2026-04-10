@@ -107,6 +107,17 @@ python train_one_gpu.py
 ```
 
 
+### Dental AP-MedSAM extension (new)
+
+For dental caries segmentation with automatic prompts, see:
+
+```bash
+python extensions/dental_ap_medsam/train_ap_medsam.py --help
+```
+
+Details: `extensions/dental_ap_medsam/README.md`.
+
+
 
 ## Acknowledgements
 - We highly appreciate all the challenge organizers and dataset owners for providing the public dataset to the community.
